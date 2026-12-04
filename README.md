@@ -8,6 +8,9 @@
 [![R-CMD-check](https://github.com/SidneyBissoli/welfarebR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/SidneyBissoli/welfarebR/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
+🇧🇷 [Leia em
+Português](https://github.com/SidneyBissoli/welfarebR/blob/master/README.pt-BR.md)
+
 welfarebR provides functions to download and process Brazilian social
 assistance data in tidy format. The package gives easy access to data
 from: - **Censo SUAS**: Annual census of the Unified Social Assistance
@@ -15,6 +18,10 @@ System (CRAS, CREAS, Municipal Management) - **CadUnico**: Deidentified
 sample from the Unified Registry for Social Programs
 
 Data sources are from the Ministry of Social Development (MDS).
+
+> **Independent project.** welfarebR is not affiliated with or endorsed
+> by the Ministry of Social Development (MDS). The data belongs to the
+> MDS, as it publishes it.
 
 ## Installation
 

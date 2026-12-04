@@ -6,3 +6,5 @@
 ^\.github$
 ^air\.toml$
 ^\.git-blame-ignore-revs$
+^README\.pt-BR\.Rmd$
+^README\.pt-BR\.md$
